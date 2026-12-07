@@ -16,3 +16,4 @@ See the table below for a list of repositories.
 | [survey123_designs](https://github.com/mtbiolab/survey123_designs) | Sharable files and file structures for re-creation of surveys with ESRI/[AGOL Survey 123](https://survey123.arcgis.com/) | Private |
 | [ecuador-turf-transplants](https://github.com/mtbiolab/ecuador-turf-transplants) | Scripts for the turf transplant experiment, Ecuador | Private |
 | [ecuador-open-top-chambers](https://github.com/mtbiolab/ecuador-open-top-chambers) | Scripts for the Open Top Chambers (OTC) experiment, Ecuador | Private |
+| [workflow_seed-scanning](https://github.com/mtbiolab/workflow_seed-scanning) | ImageJ workflow to calibrate and extract seed data from seed scans | Private |
